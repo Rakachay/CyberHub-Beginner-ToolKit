@@ -1,0 +1,24 @@
+## Langkah-langkah Instalasi & Penggunaan
+
+Ikuti panduan berurutan di bawah ini untuk mengunduh dan menjalankan CyberHub:
+
+### Langkah 1: Persiapan Environment
+Buka aplikasi Termux (atau Terminal di PC), lalu jalankan perintah ini untuk menginstal Python dan Git:
+```bash
+pkg update && pkg upgrade -y
+pkg install python git -y
+
+## Langkah 2: Install Library Pendukung
+```bash
+pip install requests dnspython
+
+## Langkah 3: Download Repository
+```bash
+git clone https://github.com/Rakachay/CyberHub.git
+
+## Langkah 4: Masuk ke Folder
+```bash
+cd CyberHub
+
+## Langkah 5: Jalankan Program
+python CyberHub.py
