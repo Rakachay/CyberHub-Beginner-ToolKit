@@ -14,11 +14,11 @@ pip install requests dnspython
 
 ## Langkah 3: Download Repository
 ```bash
-git clone https://github.com/Rakachay/CyberHub.git
+git clone https://github.com/Rakachay/CyberHub-Beginner-ToolKit
 
 ## Langkah 4: Masuk ke Folder
 ```bash
-cd CyberHub
+cd CyberHub-Beginner-ToolKit
 
 ## Langkah 5: Jalankan Program
 python CyberHub.py
